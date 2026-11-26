@@ -180,6 +180,15 @@ To do at the Sunday review: update `data.js` (the W3 and W4 Saturday build items
 
 ## Session log (newest first; a verdict for every session)
 
+- **Thu Nov 26, 2:38 PM: study moves to his personal laptop from now on.** The Anthropic key used
+  so far is his own. Pushed `dbc6bc7` (first Claude call, `categorise.py` draft, page 2, notes).
+  Not committed: he removed the `category` column from `statement_project/statement.csv` (the
+  original is in `statement copy.csv`); `test_main.py` needs the column, so restore it and send
+  only the description to Claude in code. CabDemo is now on GitHub:
+  `github.com/Tarun-Gudapati/CabDemo` (public, `6e46532`), with `database/create_cabdemo.sql` that
+  rebuilds the database (tested on a copy: 2 riders, 5 drivers, 2 rides, both CHECKs, both
+  filtered indexes).
+
 - **Wed Nov 25 (W3N2), first message 6:59 PM: "whats for today".** Checked: no answers in
   `tuesday_nov24.md` (every `> ` line empty), `hello_claude.py` unchanged since Tue 4:35 PM (no
   `load_dotenv`, `max_tokens=100000`), no `categorise.py`, no Wed morning check-in. Unless he did
@@ -450,6 +459,9 @@ To do at the Sunday review: update `data.js` (the W3 and W4 Saturday build items
   (Python Levels 1 to 5), `statement_project\` (`analyze.py`, `statement.csv`: 9 loaded, 1
   skipped), `statement_api\` (FastAPI: `main.py`, `analysis.py`), `notes\`, `ai_term_map.md`.
 - `C:\Learn stuff\ai-engineer-roadmap` = `github.com/Tarun-Gudapati/ai-engineer-roadmap` (the site).
+- `C:\Learn stuff\CabDemo` = `github.com/Tarun-Gudapati/CabDemo` (Build 1; rebuild the database
+  with `sqlcmd -S "(localdb)\MSSQLLocalDB" -i database\create_cabdemo.sql`).
+- From Nov 26, study happens on his personal laptop.
 - Both repos use the **personal Tarun-Gudapati** account. Their local git config already sets the
   author. The work GitHub account is for the company repos only.
 - Python: Command Prompt, `statement_api\.venv\Scripts\activate.bat`, then `uvicorn main:app --reload`.
