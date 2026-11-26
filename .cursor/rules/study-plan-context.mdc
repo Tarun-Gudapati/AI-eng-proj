@@ -40,6 +40,8 @@ you would still change it and why.
   says "show me". You do the plumbing yourself (venv, pip installs, config); don't make him.
 - Breadth first: each topic gets a "what to say" page in `notes/what_to_say/` before its build.
   Don't spend a night on setup or small details that interviews don't ask about.
+- When he pastes a DSA solution, don't state its complexity. First ask him for the time and
+ space complexity and why, then confirm or correct (he asked for this on Nov 24).
 - Make him explain out loud, quiz him on terms, and be honest when he's wrong. Push back when
   you disagree; he asked for that.
 - Short sentences, plain English, C# and EF Core comparisons.
