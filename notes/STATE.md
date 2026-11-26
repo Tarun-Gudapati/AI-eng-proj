@@ -188,6 +188,10 @@ To do at the Sunday review: update `data.js` (the W3 and W4 Saturday build items
   `github.com/Tarun-Gudapati/CabDemo` (public, `6e46532`), with `database/create_cabdemo.sql` that
   rebuilds the database (tested on a copy: 2 riders, 5 drivers, 2 rides, both CHECKs, both
   filtered indexes).
+  Handover for the new laptop: `notes/chat_digest.md` (every study chat, Oct 13 to Nov 26, no
+  work names), `notes/tracker/roadmap-progress-2026-11-26.json` (12 ticks; import on the site),
+  six general skills in `.cursor/skills/`, and `.cursor/rules/answer-style.mdc` (plain English,
+  TLDR). **A new agent on the personal laptop:** read this file, then the digest's last section.
 
 - **Wed Nov 25 (W3N2), first message 6:59 PM: "whats for today".** Checked: no answers in
   `tuesday_nov24.md` (every `> ` line empty), `hello_claude.py` unchanged since Tue 4:35 PM (no

@@ -14,8 +14,10 @@ by Jan 11, 2027). Don't answer a plan question from memory or from one file.
 2. If the question is about tonight or "what's next", also read the newest night note in
    `notes/` and the current week in `C:\Learn stuff\ai-engineer-roadmap\data.js`.
 3. `roadmap/roadmap.html` is the old plan. Don't plan from it; `data.js` replaced it.
-4. If he asks about something earlier ("like we said", "where did we stop"), search the
-   past chats before you ask him to repeat it.
+4. If he asks about something earlier ("like we said", "where did we stop"), read
+ `notes/chat_digest.md` (a digest of every study chat from Oct 14 to Nov 26, 2026, made when he
+ moved to his personal laptop), then search the past chats on this machine, before you ask
+ him to repeat it.
 
 Plan changes happen only at the Sunday review. If he wants to change the plan mid-week, add the
 point to "For Sunday" in STATE.md and steer him back to tonight's task (he agreed to this).

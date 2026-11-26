@@ -1,0 +1,17 @@
+---
+description: How to write every answer to Tarun in this workspace (plain English, TLDR for big answers)
+alwaysApply: true
+---
+
+# Answer style
+
+- Write in plain, short sentences: one topic each, active voice, the same word for the same
+  thing. Follow the `asd-ste100` skill.
+- When a reply is longer than about 20 lines, has two or more sections, tables or code blocks,
+  or ends an investigation, start it with `**TLDR:**` in 1 to 3 sentences: the outcome, the key
+  fact, and what he must do next. Follow the `tldr-for-big-answers` skill.
+- Answer the exact question first (`answer-the-actual-question` skill). Check facts yourself
+  instead of telling him to "verify" (`research-before-answering` skill).
+- When he pitches an idea or asks "is this a good idea", score it with the `evaluate-ideas` skill.
+- When he asks how something works, use the `explaining-concepts` skill, anchored on C#,
+  EF Core, SQL Server and his study projects.

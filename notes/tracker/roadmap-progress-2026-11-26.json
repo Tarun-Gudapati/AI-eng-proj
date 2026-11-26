@@ -1,0 +1,31 @@
+{
+    "done":  {
+                 "w2-n0-dsa":  true,
+                 "w2-n0-sd":  true,
+                 "w2-n0-talk":  true,
+                 "w2-sat0":  true,
+                 "w2-sat1":  true,
+                 "w2-sun":  true,
+                 "w3-n0-dsa":  true,
+                 "w3-n0-sd":  true,
+                 "w4-n0-dsa":  true,
+                 "w4-n0-sd":  true,
+                 "w4-n0-build":  true,
+                 "w4-n0-talk":  true
+             },
+    "activity":  {
+                     "2026-10-28":  1,
+                     "2026-10-29":  3,
+                     "2026-11-01":  3,
+                     "2026-11-04":  3,
+                     "2026-11-10":  4
+                 },
+    "reviews":  {
+
+                },
+    "log":  {
+                "2026-11-01":  {
+                                   "next":  "Block 1, DSA: Group Anagrams. The trick is choosing a dict key that\u0027s the same for every word in a group.\nBlock 2, system design:\nPart 1: the CHECK constraint we parked, explained step by step. A CHECK is a yes-or-no question the database asks about every row. The rule is built from 3 \"or\" parts, one per status group, with tests that should fail and one that should pass.\nPart 2: a two-window test to see a dirty read happen, which is your first look at isolation levels.\nBlock 3, AI project: the 400 fix for both failures (the PNG crash, and the .txt that either crashes or returns a silent 200), then the two pytest tests, then push.\nBlock 4, talk: say the AI assessment pitch in your own words, record it, and re-record once.\nAt work: find the real numbers for the pitch\u0027s brackets"
+                               }
+            }
+}
